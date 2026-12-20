@@ -15,17 +15,15 @@ jobs:
         with:
           submodules: recursive
 
-      # El zip de GitHub no incluye los submódulos. Si core/ o rcheevos/ están
-      # vacíos, se descargan aquí.
       - name: Asegurar el núcleo (core) y rcheevos
         run: |
           if [ ! -f core/src/hires_runtime.h ]; then
             rm -rf core
             git clone --depth 1 --branch mainSub https://github.com/SapphireRhodonite/SeedlessDS-Core.git core
           fi
-          if [ -z "$(ls -A app/src/main/cpp/rcheevos 2>/dev/null)" ]; then
+          if [ ! -f app/src/main/cpp/rcheevos/src/rc_client.c ]; then
             rm -rf app/src/main/cpp/rcheevos
-            git clone --depth 1 https://github.com/RetroAchievements/rcheevos.git app/src/main/cpp/rcheevos
+            git clone --depth 1 --branch v12.3.0 https://github.com/RetroAchievements/rcheevos.git app/src/main/cpp/rcheevos
           fi
 
       - name: JDK 25
