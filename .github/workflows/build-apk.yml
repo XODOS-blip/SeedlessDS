@@ -1,0 +1,56 @@
+name: Compilar APK (debug)
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      # El zip de GitHub no incluye los submódulos. Si core/ o rcheevos/ están
+      # vacíos, se descargan aquí.
+      - name: Asegurar el núcleo (core) y rcheevos
+        run: |
+          if [ ! -f core/src/hires_runtime.h ]; then
+            rm -rf core
+            git clone --depth 1 --branch mainSub https://github.com/SapphireRhodonite/SeedlessDS-Core.git core
+          fi
+          if [ -z "$(ls -A app/src/main/cpp/rcheevos 2>/dev/null)" ]; then
+            rm -rf app/src/main/cpp/rcheevos
+            git clone --depth 1 https://github.com/RetroAchievements/rcheevos.git app/src/main/cpp/rcheevos
+          fi
+
+      - name: JDK 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - name: Android SDK, NDK y CMake
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-36" "build-tools;36.0.0" \
+            "ndk;30.0.16248370" "cmake;3.22.1"
+
+      - name: Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Compilar
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace
+
+      - name: Subir el APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: SeedlessDS-es-debug
+          path: app/build/outputs/apk/debug/*.apk

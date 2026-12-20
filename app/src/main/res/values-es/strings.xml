@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_local_multiplayer_status">"Estado del multijugador local."</string>
+    <string name="settings_multiplayer_wifi">"Multijugador / WiFi"</string>
+    <string name="settings_the_emulator_does_not_support_local">"El emulador no admite el multijugador local ni la conexión WiFi de DS."</string>
+</resources>

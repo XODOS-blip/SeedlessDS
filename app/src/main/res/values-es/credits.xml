@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="credits_loading">Cargando…</string>
+    <string name="credits_title">Creado por</string>
+    <string name="credits_tap_skip">Toca para saltar</string>
+    <string name="credits_role_creator">Creador de SeedlessDS</string>
+    <string name="credits_role_drastic">Autores originales de DraStic (base del núcleo)</string>
+    <string name="credits_role_spanish">Multijugador en español y pantalla de créditos</string>
+</resources>

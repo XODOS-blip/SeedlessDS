@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="multiplayer_title">Multijugador</string>
+    <string name="mp_bluetooth_title">¿Apagar el Bluetooth para jugar en local?</string>
+    <string name="mp_bluetooth_message">El Bluetooth puede retrasar los mensajes del Wi‑Fi y ralentizar el juego. Al apagarlo se desconectan los mandos y los auriculares Bluetooth.</string>
+    <string name="mp_bluetooth_turn_off">Apagar</string>
+    <string name="mp_bluetooth_keep_on">Dejarlo encendido</string>
+    <string name="mp_bluetooth_settings_unavailable">No se pudieron abrir los ajustes de Bluetooth.</string>
+    <string name="multiplayer_back">Atrás</string>
+    <string name="multiplayer_direct_failed">No se pudo crear la sala directa. Revisa el Wi‑Fi y cierra cualquier otro grupo Wi‑Fi Direct. Este dispositivo debe admitir un grupo de 5 GHz.</string>
+    <string name="multiplayer_direct_stop_failed">No se pudo confirmar que la red directa se cerró. Revisa los ajustes de Wi‑Fi de Android.</string>
+    <string name="multiplayer_finish_game">Sal del juego antes de cambiar la conexión multijugador.</string>
+    <string name="multiplayer_connection_failed">No se pudo conectar. Revisa el grupo Wi‑Fi Direct e inténtalo de nuevo.</string>
+    <string name="multiplayer_operation_unavailable">Los estados guardados y el avance rápido no están disponibles durante el multijugador local.</string>
+    <string name="multiplayer_interrupted_message">La conexión multijugador se cerró porque el juego estuvo en pausa durante 3 segundos. Sal del juego y vuelve a entrar a la sala para seguir jugando.</string>
+    <string name="mp_create_title">Crear sala</string>
+    <string name="mp_code_title">Código</string>
+    <string name="mp_nearby">Salas cercanas</string>
+    <string name="mp_searching">Buscando…</string>
+    <string name="mp_nearby_empty">Todavía no hay salas cerca. Pídele el código al anfitrión o crea tu propia sala.</string>
+    <string name="mp_room_of">Sala de %1$s</string>
+    <string name="mp_invite_title">%1$s abrió una sala cerca</string>
+    <string name="mp_join">Unirse</string>
+    <string name="mp_hint_create">Crear</string>
+    <string name="mp_hint_library">Biblioteca</string>
+    <string name="mp_profile_cd">Tu perfil de DS: %1$s</string>
+    <string name="mp_play_rom">Todos con el juego</string>
+    <string name="mp_play_download">Descarga DS (Download Play)</string>
+    <string name="mp_play_chat">PictoChat</string>
+    <string name="mp_play_rom_desc">Cada consola abre su propia copia del mismo juego.</string>
+    <string name="mp_play_download_desc">Solo tú tienes el juego. Los demás lo reciben.</string>
+    <string name="mp_play_chat_desc">Chatea y dibuja. Nadie necesita un juego.</string>
+    <string name="mp_how_play">¿Cómo van a jugar?</string>
+    <string name="mp_pick_game">Elige el juego</string>
+    <string name="mp_no_games">Tu biblioteca aún no tiene juegos de DS.</string>
+    <string name="mp_filter_recent">RECIENTES</string>
+    <string name="mp_filter_all">TODOS</string>
+    <string name="mp_net_direct">Sala directa</string>
+    <string name="mp_hint_choose">Elegir</string>
+    <string name="mp_next">Siguiente</string>
+    <string name="mp_direct_unavailable">Wi‑Fi Direct no está disponible en este dispositivo.</string>
+    <string name="mp_direct_permission">Permite la detección de dispositivos cercanos para jugar por Wi‑Fi Direct.</string>
+    <string name="mp_open_room">Abrir sala</string>
+    <string name="mp_save_game">Guardar</string>
+    <string name="mp_tag_direct">DIRECTA</string>
+    <string name="mp_tag_wifi">WI‑FI</string>
+    <string name="mp_tag_host">ANFITRIÓN</string>
+    <string name="mp_tag_connecting">CONECTANDO</string>
+    <string name="mp_tag_left">DESCONECTADO</string>
+    <string name="mp_tag_you">TÚ</string>
+    <string name="mp_tag_ping">%1$d MS</string>
+    <string name="mp_tag_in_game">EN JUEGO</string>
+    <string name="mp_free">Libre</string>
+    <string name="mp_tag_waiting">EN ESPERA</string>
+    <string name="mp_code_label">CÓDIGO</string>
+    <string name="mp_code_for">para unirse</string>
+    <string name="mp_game_change">%1$s · Cambiar</string>
+    <string name="mp_game_pick">Elige un juego</string>
+    <string name="mp_start">Empezar · %1$d</string>
+    <string name="mp_waiting">Esperando…</string>
+    <string name="mp_hint_game">Juego</string>
+    <string name="mp_hint_close">Cerrar</string>
+    <string name="mp_hint_details">Detalles</string>
+    <string name="mp_joined">%1$s se unió</string>
+    <string name="mp_left">%1$s se desconectó</string>
+    <string name="mp_details">Detalles de la sala</string>
+    <string name="mp_close_title">¿Cerrar la sala?</string>
+    <string name="mp_close_body">Todos los de la sala se desconectarán.</string>
+    <string name="mp_close_room">Cerrar sala</string>
+    <string name="mp_keep_open">Mantenerla abierta</string>
+    <string name="mp_stay">Quedarme</string>
+    <string name="mp_leave_title">¿Salir de la sala?</string>
+    <string name="mp_leave_body">Puedes volver a entrar con el código mientras la sala siga abierta.</string>
+    <string name="mp_leave">Salir</string>
+    <string name="mp_duplicate">Ya hay otro «%1$s». Cambia tu nombre de DS para que nadie se confunda.</string>
+    <string name="mp_have_game">Lo tienes · se abre cuando %1$s empiece</string>
+    <string name="mp_open_now">Abrir ahora</string>
+    <string name="mp_missing_game">Este juego no está en tu biblioteca.</string>
+    <string name="mp_download_guest">Lo recibirás con la Descarga DS</string>
+    <string name="mp_chat_guest">Abre PictoChat desde el menú de la DS</string>
+    <string name="mp_waiting_host">Esperando a que %1$s elija el juego</string>
+    <string name="mp_pause_warning">Pausar más de 3 s termina la conexión</string>
+    <string name="mp_host_closed">El anfitrión cerró la sala.</string>
+    <string name="mp_hint_open">Abrir juego</string>
+    <string name="mp_hint_leave">Salir</string>
+    <string name="mp_bios_needed">Necesita BIOS y firmware de DS · Configurar</string>
+    <string name="mp_join_title">Unirse a una sala</string>
+    <string name="mp_tab_code">CÓDIGO</string>
+    <string name="mp_code_hint">Escribe el código que aparece en la sala del anfitrión.</string>
+    <string name="mp_code_missing">Ninguna sala cercana tiene ese código.</string>
+    <string name="mp_enter">Entrar</string>
+    <string name="mp_hint_type">Escribir</string>
+    <string name="mp_hint_erase">Borrar</string>
+    <string name="mp_entering">Entrando a %1$s</string>
+    <string name="mp_you">Tú</string>
+    <string name="mp_found">Sala encontrada</string>
+    <string name="mp_joining_network">Uniéndose a la red de %1$s</string>
+    <string name="mp_joining_network_sub">Sin contraseñas. Tu Wi‑Fi de siempre sigue conectado.</string>
+    <string name="mp_entering_room">Entrando a la sala</string>
+    <string name="mp_cancel">Cancelar</string>
+    <string name="mp_fail_title">No se pudo unir automáticamente</string>
+    <string name="mp_fail_closer">Acércate a la consola de %1$s.</string>
+    <string name="mp_fail_wifi">Comprueba que el Wi‑Fi esté activado.</string>
+    <string name="mp_retry">Reintentar</string>
+    <string name="mp_network">Red</string>
+    <string name="mp_password">Contraseña</string>
+    <string name="mp_open_wifi">Abrir Wi‑Fi de Android</string>
+    <string name="mp_perm_title">Juega con consolas cercanas</string>
+    <string name="mp_perm_body">Android te pedirá «%1$s». SeedlessDS lo usa solo para las salas.</string>
+    <string name="mp_continue">Continuar</string>
+    <string name="mp_not_now">Ahora no</string>
+    <string name="mp_profile_title">Perfil de DS</string>
+    <string name="mp_profile_sub">Las salas y los juegos lo ven</string>
+    <string name="mp_message">Mensaje</string>
+    <string name="mp_birthday">Cumpleaños</string>
+    <string name="mp_colour">Color favorito</string>
+    <string name="mp_symbol">Símbolo</string>
+    <string name="mp_save">Guardar</string>
+    <string name="mp_profile_firmware_note">El menú de la DS y PictoChat usan el nombre guardado en tu propio firmware de DS.</string>
+    <string name="mp_profile_room_note">Un nombre nuevo se usa la próxima vez que te unas a una sala.</string>
+    <string name="mp_hint_colour">Color</string>
+    <string-array name="mp_colour_names">
+        <item>Gris</item>
+        <item>Marrón</item>
+        <item>Rojo</item>
+        <item>Rosa</item>
+        <item>Naranja</item>
+        <item>Amarillo</item>
+        <item>Lima</item>
+        <item>Verde</item>
+        <item>Verde oscuro</item>
+        <item>Turquesa</item>
+        <item>Celeste</item>
+        <item>Azul</item>
+        <item>Azul oscuro</item>
+        <item>Morado</item>
+        <item>Violeta</item>
+        <item>Fucsia</item>
+    </string-array>
+    <string-array name="mp_symbol_names">
+        <item>Inicial</item>
+        <item>Estrella</item>
+        <item>Corazón</item>
+        <item>Nota</item>
+        <item>Rayo</item>
+        <item>Luna</item>
+        <item>Corona</item>
+        <item>Carita</item>
+        <item>Flor</item>
+        <item>Hoja</item>
+        <item>Diamante</item>
+        <item>Mando</item>
+    </string-array>
+    <string-array name="mp_months">
+        <item>enero</item>
+        <item>febrero</item>
+        <item>marzo</item>
+        <item>abril</item>
+        <item>mayo</item>
+        <item>junio</item>
+        <item>julio</item>
+        <item>agosto</item>
+        <item>septiembre</item>
+        <item>octubre</item>
+        <item>noviembre</item>
+        <item>diciembre</item>
+    </string-array>
+    <string name="mp_back_room">Volver a la sala</string>
+    <string name="mp_birthday_value">%1$d de %2$s</string>
+    <string name="mp_change_name">Cambiar nombre</string>
+    <string name="mp_each_needs">LO QUE NECESITA CADA CONSOLA</string>
+    <string name="mp_enter_code">Introducir código</string>
+    <string name="mp_filter_favorites">★ FAVORITOS</string>
+    <string name="mp_first_time">PRIMERA VEZ</string>
+    <string name="mp_hint_choose_next">Elegir · otra vez: siguiente</string>
+    <string name="mp_hint_edit">Editar</string>
+    <string name="mp_hint_letter">Letra</string>
+    <string name="mp_max">%1$d MÁX.</string>
+    <string name="mp_meta_chat">Hasta 16 jugadores · Menú de la DS</string>
+    <string name="mp_meta_chat_locked">Necesita tu BIOS y firmware de DS · Configurar</string>
+    <string name="mp_meta_download">Hasta 8 jugadores · Los invitados necesitan BIOS de DS</string>
+    <string name="mp_meta_rom">Hasta 8 jugadores · No requiere BIOS</string>
+    <string name="mp_name">Nombre</string>
+    <string name="mp_need_menu">MENÚ DS</string>
+    <string name="mp_need_receives">RECIBE</string>
+    <string name="mp_notice">OJO</string>
+    <string name="mp_notice_name">MISMO NOMBRE</string>
+    <string name="mp_perm_direct">Abre una sala directa, sin contraseñas</string>
+    <string name="mp_perm_direct_sub">Tu Wi‑Fi sigue conectado</string>
+    <string name="mp_perm_find">Encuentra salas a tu alrededor</string>
+    <string name="mp_perm_find_sub">Solo mientras estás en Multijugador</string>
+    <string name="mp_perm_location">Ubicación</string>
+    <string name="mp_perm_nearby">Dispositivos cercanos</string>
+    <string name="mp_perm_private">No necesita internet</string>
+    <string name="mp_perm_private_sub">Nunca se lee tu ubicación</string>
+    <string name="mp_perm_radar">TÚ · CONSOLAS CERCANAS</string>
+    <string name="mp_players_of">%1$d/%2$d JUGADORES</string>
+    <string name="mp_search_empty">Ningún juego coincide con tu búsqueda.</string>
+    <string name="mp_search_games">Buscar entre %1$d juegos</string>
+    <string name="mp_step_mode">MODO</string>
+    <string name="mp_step_of">PASO %1$d/%2$d</string>
+    <string name="mp_tag_download">DESCARGA</string>
+    <string name="mp_tag_not_connected">SIN CONEXIÓN</string>
+    <string name="mp_wifi_short">Wi‑Fi de Android</string>
+    <plurals name="mp_count_favorites">
+        <item quantity="one">%d favorito</item>
+        <item quantity="many">%d favoritos</item>
+        <item quantity="other">%d favoritos</item>
+    </plurals>
+    <plurals name="mp_count_found">
+        <item quantity="one">%d encontrada</item>
+        <item quantity="many">%d encontradas</item>
+        <item quantity="other">%d encontradas</item>
+    </plurals>
+    <plurals name="mp_count_games">
+        <item quantity="one">%d juego</item>
+        <item quantity="many">%d juegos</item>
+        <item quantity="other">%d juegos</item>
+    </plurals>
+    <plurals name="mp_count_recent">
+        <item quantity="one">%d reciente</item>
+        <item quantity="many">%d recientes</item>
+        <item quantity="other">%d recientes</item>
+    </plurals>
+    <plurals name="mp_rooms">
+        <item quantity="one">%d sala</item>
+        <item quantity="many">%d salas</item>
+        <item quantity="other">%d salas</item>
+    </plurals>
+    <string name="mp_hint_symbol">Símbolo</string>
+    <string name="mp_hint_profile">Perfil</string>
+    <string name="multiplayer_interrupted_title">Multijugador desconectado</string>
+    <string name="multiplayer_download_play">Descarga DS (Download Play)</string>
+    <string name="firmware_boot">Iniciar firmware de DS</string>
+    <string name="firmware_title">Firmware de DS</string>
+    <string name="multiplayer_firmware_load_failed">No se pudo iniciar el firmware de DS</string>
+    <string name="multiplayer_firmware_load_error">Importa la BIOS ARM7, la BIOS ARM9 y el firmware de 256 KB de DS en Herramientas del sistema y vuelve a intentarlo.</string>
+    <string name="mp_last_played">Última partida: %1$s</string>
+    <string name="mp_filter_library">Biblioteca</string>
+    <string name="mp_show_all">Mostrar todos</string>
+    <string name="mp_reading_headers">Leyendo cabeceras de los cartuchos…</string>
+    <string name="mp_no_games_for_mode">No hay juegos compatibles. Elige Mostrar todos para ver tu biblioteca.</string>
+    <string name="mp_wfc_mode_unconfirmed">WFC · modo local sin confirmar</string>
+    <string name="mp_mode_unconfirmed">Modo sin confirmar</string>
+    <string name="mp_selection_changed">El cartucho seleccionado cambió. Elige un juego de la lista.</string>
+    <string name="mp_compatible_short">Compatible</string>
+    <string name="mp_choose_compatible">Elige un título compatible</string>
+    <string name="mp_other_games">Otros juegos…</string>
+    <string name="mp_compatible_title">Título compatible</string>
+    <string name="mp_exact_title">Título coincidente</string>
+    <string name="mp_experimental_title">Experimental · abrir manualmente</string>
+    <string name="mp_no_local_titles">No hay títulos coincidentes en tu biblioteca.</string>
+    <string name="mp_try_title">¿Probar este juego?</string>
+    <string name="mp_try_warning">Es posible que esta combinación no funcione. Consulta los manuales de los juegos para ver la compatibilidad.</string>
+    <string name="mp_try_game">Probar juego</string>
+    <string name="mp_revision">Rev. %1$d</string>
+</resources>
