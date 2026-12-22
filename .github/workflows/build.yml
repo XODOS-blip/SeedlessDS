@@ -1,0 +1,7 @@
+
+# 3. Busca la línea "platforms;android-37.0" y cámbiala por "platforms;android-37.0.0" (usa Ctrl + W para buscar, luego guarda con Ctrl + O y sal con Ctrl 
+#    + X)
+# 4. Sube el cambio
+git add .github/workflows/build.yml git commit -m "fix: correct Android platform package to android-37.0"
+git push
+
