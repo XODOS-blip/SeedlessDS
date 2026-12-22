@@ -7,7 +7,7 @@
     <string name="mp_bluetooth_keep_on">Dejarlo encendido</string>
     <string name="mp_bluetooth_settings_unavailable">No se pudieron abrir los ajustes de Bluetooth.</string>
     <string name="multiplayer_back">Atrás</string>
-    <string name="multiplayer_direct_failed">No se pudo crear la sala directa. Revisa el Wi‑Fi y cierra cualquier otro grupo Wi‑Fi Direct. Este dispositivo debe admitir un grupo de 5 GHz.</string>
+    <string name="multiplayer_direct_failed">No se pudo crear la sala directa. Revisa el Wi‑Fi y cierra cualquier otro grupo Wi‑Fi Direct. Apaga también la VPN y el punto de acceso.</string>
     <string name="multiplayer_direct_stop_failed">No se pudo confirmar que la red directa se cerró. Revisa los ajustes de Wi‑Fi de Android.</string>
     <string name="multiplayer_finish_game">Sal del juego antes de cambiar la conexión multijugador.</string>
     <string name="multiplayer_connection_failed">No se pudo conectar. Revisa el grupo Wi‑Fi Direct e inténtalo de nuevo.</string>

@@ -99,13 +99,32 @@ object MultiplayerDirectNetwork {
             trace?.at("group", "build_group_config")
             @Suppress("DEPRECATION")
             val frequency = (application.getSystemService(Context.WIFI_SERVICE) as? WifiManager)?.connectionInfo?.frequency ?: -1
-            val builder = WifiP2pConfig.Builder().setNetworkName(pending.name).setPassphrase(password)
-                .enablePersistentMode(false)
-            if (frequency in 4900..5900) builder.setGroupOperatingFrequency(frequency)
-            else builder.setGroupOperatingBand(WifiP2pConfig.GROUP_OWNER_BAND_5GHZ)
-            val config = builder.build()
+            // 5 GHz da menos retraso; si el equipo no puede, se prueba en automático y en 2,4 GHz.
+            val attempts = buildList<WifiP2pConfig.Builder.() -> Unit> {
+                if (frequency in 4900..5900) add { setGroupOperatingFrequency(frequency) }
+                add { setGroupOperatingBand(WifiP2pConfig.GROUP_OWNER_BAND_5GHZ) }
+                add { setGroupOperatingBand(WifiP2pConfig.GROUP_OWNER_BAND_AUTO) }
+                add { setGroupOperatingBand(WifiP2pConfig.GROUP_OWNER_BAND_2GHZ) }
+            }
             trace?.at("group", "create_group")
-            action { manager.createGroup(channel, config, it) }
+            var failure: ActionFailure? = null
+            for (selectBand in attempts) {
+                val builder = WifiP2pConfig.Builder().setNetworkName(pending.name).setPassphrase(password)
+                    .enablePersistentMode(false)
+                builder.selectBand()
+                val config = builder.build()
+                try {
+                    action { manager.createGroup(channel, config, it) }
+                    failure = null
+                    break
+                } catch (error: ActionFailure) {
+                    if (error.reason == WifiP2pManager.P2P_UNSUPPORTED) throw error
+                    com.seedlessds.app.AppLog.w("MultiplayerDirect", "createGroup failed, trying next band", error)
+                    failure = error
+                    delay(800)
+                }
+            }
+            failure?.let { throw it }
             trace?.at("group", "await_group_route")
             awaitGroup(pending, true, 20_000).also { current = Network(it, password) }
         } catch (error: Throwable) {

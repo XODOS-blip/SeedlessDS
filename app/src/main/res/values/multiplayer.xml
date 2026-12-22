@@ -7,7 +7,7 @@
     <string name="mp_bluetooth_keep_on">Keep on</string>
     <string name="mp_bluetooth_settings_unavailable">Could not open Bluetooth settings.</string>
     <string name="multiplayer_back">Back</string>
-    <string name="multiplayer_direct_failed">Could not create the direct room. Check Wi-Fi and close any other Wi-Fi Direct group. This device must support a 5 GHz group.</string>
+    <string name="multiplayer_direct_failed">Could not create the direct room. Check Wi-Fi and close any other Wi-Fi Direct group. Also turn off any VPN or hotspot.</string>
     <string name="multiplayer_direct_stop_failed">Could not confirm that the direct network closed. Check Android Wi-Fi settings.</string>
     <string name="multiplayer_finish_game">Exit the game before changing the multiplayer connection.</string>
     <string name="multiplayer_connection_failed">Could not connect. Check the Wi-Fi Direct group and try again.</string>
